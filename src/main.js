@@ -1,5 +1,5 @@
-//import { gsap } from "gsap";
-//import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { DotLottie } from "@lottiefiles/dotlottie-web";
 
 gsap.registerPlugin(ScrollTrigger);

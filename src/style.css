@@ -57,8 +57,21 @@
 
 @font-face {
   font-family: "Marianne";
-  public: url("./assets/fonts/marianne/Marianne-ExtraBold.otf") format("otf"),
-       url("./assets/fonts/marianne/Marianne-ExtraBold.otf") format("otf");
+  src: url("./fonts/marianne/Marianne-Regular.otf") format("opentype");
   font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Marianne";
+  src: url("./fonts/marianne/Marianne-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Marianne";
+  src: url("./fonts/marianne/Marianne-ExtraBold.otf") format("opentype");
+  font-weight: 800;
   font-style: normal;
 }
